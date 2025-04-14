@@ -5,7 +5,7 @@ description: This is my ublue based OS.
 
 # the base image to build on top of (FROM) and the version tag to use
 base-image: ghcr.io/ublue-os/silverblue-nvidia
-image-version: 41 # latest is also supported if you want new updates ASAP
+image-version: 42 # latest is also supported if you want new updates ASAP
 
 # module configuration, executed in order
 # you can include multiple instances of the same module
@@ -71,13 +71,13 @@ modules:
       ##- firefox
       ##- firefox-langpacks # also remove firefox dependency (not required for all packages, this is a special case)
     replace:
-      - from-repo: https://copr.fedorainfracloud.org/coprs/trixieua/mutter-patched/repo/fedora-%OS_VERSION%/trixieua-mutter-patched-fedora-%OS_VERSION%.repo
-        packages:
-          - gnome-shell
-          - mutter
-          - mutter-common
-          - xorg-x11-server-Xwayland
-          - gdm
+      #- from-repo: https://copr.fedorainfracloud.org/coprs/trixieua/mutter-patched/repo/fedora-%OS_VERSION%/trixieua-mutter-patched-fedora-%OS_VERSION%.repo
+        #packages:
+          #- gnome-shell
+          #- mutter
+          #- mutter-common
+          #- xorg-x11-server-Xwayland
+          #- gdm
       
   - type: script
     scripts: []
