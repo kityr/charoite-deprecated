@@ -70,7 +70,7 @@ modules:
       # "firefox" is the main package, "firefox-langpacks" is a dependency
       ##- firefox
       ##- firefox-langpacks # also remove firefox dependency (not required for all packages, this is a special case)
-    replace:
+    replace: []
       #- from-repo: https://copr.fedorainfracloud.org/coprs/trixieua/mutter-patched/repo/fedora-%OS_VERSION%/trixieua-mutter-patched-fedora-%OS_VERSION%.repo
         #packages:
           #- gnome-shell
